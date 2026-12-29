@@ -9,7 +9,7 @@
 
 I'm currently deepening my skills in backend development. I like building projects that solve my own problems first — and have the potential to help others along the way.
 
-🔭 **Current focused:** Frontend Frameworks & API usage
+🔭 **Current focus:** Agentic Development
 
 </div>
 
