@@ -1,19 +1,19 @@
-# Hi, I'm Mahi
+![Mahi — Aspiring Web Engineer & AI Developer](./mahi.svg)
 
-I'm Md. Mahidul Islam, a CSE student at BUBT in Dhaka, Bangladesh. I'm learning backend development and exploring how human-computer interaction can make everyday tasks simpler. I'm also experimenting with AI agent workflows. I'm open to internships and full-time roles in web engineering and AI development.
+<p align="center">
+  <a href="https://mahidul-islam.vercel.app/">Portfolio</a> &nbsp; · &nbsp; <a href="https://github.com/mahidul-islam-v/mahidul-islam-v/blob/main/Mahidul-Islam-Resume-AI-Developer.pdf">Résumé</a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/mahi-dl/">LinkedIn</a> &nbsp; · &nbsp; <a href="mailto:mahidulislam.00713@gmail.com">Email</a>
+</p>
 
-[Portfolio](https://mahidul-islam.vercel.app/) · [Résumé (PDF)](./Mahidul-Islam-Resume-AI-Developer.pdf) · [LinkedIn](https://www.linkedin.com/in/mahi-dl/) · [Email](mailto:mahidulislam.00713@gmail.com)
+---
 
-## Projects
-
-Code agents wrote the two marketplaces below under my direction.
-
-- [GreenBasket](https://github.com/mahidul-islam-v/greenbasket-client) is a grocery shopping app using React, Express, and MongoDB. Its assistant searches the catalog and checks stock before updating the cart. I directed the coding agents and reviewed their changes in small steps. [Try GreenBasket](https://greenbasket-client-sigma.vercel.app/shop)
-- [GearPort](https://github.com/mahidul-islam-v/gearport-client) is a Next.js marketplace for renting equipment in Bangladesh. [Open GearPort](https://gearport-client.vercel.app/)
-- [Color Flipper](https://github.com/mahidul-islam-v/Color-Flipper) is a small app I hand-coded in vanilla JavaScript. Click the button to change the background color. [Try Color Flipper](https://mahidul-islam-v.github.io/Color-Flipper/)
-
-## Toolkit
-
-- **Languages** · JavaScript, TypeScript, Python, C++
-- **Web** · React, Next.js, Express, FastAPI
-- **Database and tools** · MongoDB, Git, Bash
+<p align="center">
+  <img width='36' height='36' alt='JavaScript' title='JavaScript' src='https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/javascript/javascript-original.svg'> &nbsp;&nbsp;&nbsp;
+  <img width='36' height='36' alt='TypeScript' title='TypeScript' src='https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/typescript/typescript-original.svg'> &nbsp;&nbsp;&nbsp;
+  <img width='36' height='36' alt='React' title='React' src='https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/react/react-original.svg'> &nbsp;&nbsp;&nbsp;
+  <img width='36' height='36' alt='Next.js' title='Next.js' src='https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/nextjs/nextjs-original.svg'> &nbsp;&nbsp;&nbsp;
+  <img width='36' height='36' alt='Tailwind CSS' title='Tailwind CSS' src='https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/tailwindcss/tailwindcss-original.svg'> &nbsp;&nbsp;&nbsp;
+  <img width='36' height='36' alt='Python' title='Python' src='https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/python/python-original.svg'> &nbsp;&nbsp;&nbsp;
+  <img width='36' height='36' alt='FastAPI' title='FastAPI' src='https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/fastapi/fastapi-original.svg'> &nbsp;&nbsp;&nbsp;
+  <img width='36' height='36' alt='MongoDB' title='MongoDB' src='https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/mongodb/mongodb-original.svg'> &nbsp;&nbsp;&nbsp;
+  <img width='36' height='36' alt='Git' title='Git' src='https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/git/git-original.svg'>
+</p>
