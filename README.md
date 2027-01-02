@@ -2,7 +2,7 @@
 
 I’m **Md. Mahidul Islam**, a CSE student at BUBT in Dhaka, Bangladesh. I’m learning backend development and working on projects in human-computer interaction (HCI).
 
-I use [Relay](https://mahidul-islam.vercel.app/#workflow) to coordinate AI agents. One writes the code, another checks it, and I review the changes before deciding what ships.
+I use [Relay](https://mahidul-islam.vercel.app/#workflow) to coordinate specialized AI agents. One agent writes the code, another checks it, and I review the changes before deciding what ships.
 
 I’m open to internships and full-time roles in **web engineering** and **AI development**.
 
